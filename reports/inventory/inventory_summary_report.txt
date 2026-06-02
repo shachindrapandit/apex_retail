@@ -1,0 +1,11 @@
+INVENTORY INTELLIGENCE REPORT
+==================================================
+
+Total Products: 91
+Critical Alerts: 2
+Average Days Remaining: 11980.85
+
+Risk Distribution
+------------------------------
+LOW: 89
+CRITICAL: 2

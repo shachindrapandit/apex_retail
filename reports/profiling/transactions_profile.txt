@@ -1,0 +1,40 @@
+PROFILE REPORT: transactions
+
+Shape:
+(200, 5)
+
+Columns:
+['transaction_id', 'date', 'customer_id', 'product_id', 'quantity']
+
+Data Types:
+transaction_id    int64
+date                str
+customer_id       int64
+product_id        int64
+quantity          int64
+dtype: object
+
+Missing Values:
+transaction_id    0
+date              0
+customer_id       0
+product_id        0
+quantity          0
+dtype: int64
+
+Duplicate Rows:
+0
+
+Summary:
+        transaction_id        date  customer_id  product_id    quantity
+count       200.000000         200   200.000000  200.000000  200.000000
+unique             NaN         178          NaN         NaN         NaN
+top                NaN  2025-01-25          NaN         NaN         NaN
+freq               NaN           2          NaN         NaN         NaN
+mean       5099.500000         NaN  1069.895000   48.570000    2.525000
+std          57.879185         NaN   634.709971   30.882255    1.147151
+min        5000.000000         NaN  1001.000000    1.000000    1.000000
+25%        5049.750000         NaN  1014.000000   22.750000    1.000000
+50%        5099.500000         NaN  1026.000000   48.000000    3.000000
+75%        5149.250000         NaN  1038.000000   74.000000    4.000000
+max        5199.000000         NaN  9999.000000  100.000000    4.000000

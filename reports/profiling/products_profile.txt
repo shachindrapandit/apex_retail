@@ -1,0 +1,40 @@
+PROFILE REPORT: products
+
+Shape:
+(100, 5)
+
+Columns:
+['product_id', 'product_name', 'category', 'price', 'stock']
+
+Data Types:
+product_id        int64
+product_name        str
+category            str
+price           float64
+stock             int64
+dtype: object
+
+Missing Values:
+product_id      0
+product_name    0
+category        0
+price           0
+stock           0
+dtype: int64
+
+Duplicate Rows:
+0
+
+Summary:
+        product_id        product_name     category        price      stock
+count   100.000000                 100          100   100.000000  100.00000
+unique         NaN                  25            5          NaN        NaN
+top            NaN  Moleskine Notebook  Electronics          NaN        NaN
+freq           NaN                   7           23          NaN        NaN
+mean     50.500000                 NaN          NaN   555.823500   51.90000
+std      29.011492                 NaN          NaN   374.607017   28.92327
+min       1.000000                 NaN          NaN     0.000000    0.00000
+25%      25.750000                 NaN          NaN   187.772500   29.00000
+50%      50.500000                 NaN          NaN   534.735000   55.00000
+75%      75.250000                 NaN          NaN   915.295000   75.00000
+max     100.000000                 NaN          NaN  1181.010000  100.00000

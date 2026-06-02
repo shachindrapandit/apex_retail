@@ -1,0 +1,10 @@
+MASTER DATASET REPORT
+==================================================
+
+Customers Rows: 50
+Products Rows: 100
+Transactions Rows: 200
+Valid Transactions Rows: 199
+Removed Orphan Records: 1
+Master Dataset Rows: 199
+Master Dataset Columns: 17

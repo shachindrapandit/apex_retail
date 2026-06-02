@@ -1,0 +1,6 @@
+DATA AUDIT SUMMARY
+==================================================
+
+- Found 1 transactions with invalid customers
+- Found 3 negative stock records
+- Column 'stock' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -50, -50, -50

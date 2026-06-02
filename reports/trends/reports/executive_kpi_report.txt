@@ -1,0 +1,8 @@
+EXECUTIVE KPI REPORT
+==================================================
+
+Total Sales: 268492.46
+Total Transactions: 199
+Total Customers: 50
+Total Products: 91
+Average Order Value: 1349.21

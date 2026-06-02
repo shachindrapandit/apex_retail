@@ -1,0 +1,101 @@
+Product_ID,Product_Name,Category,Price,Stock
+1,KitchenAid Mixer,Kitchen,218.9,29
+2,Post-it Super Sticky,Stationery,436.55,74
+3,Theragun Mini,Fitness,583.85,61
+4,Instant Pot Duo,Kitchen,916.75,75
+5,Theragun Mini,Fitness,1026.88,75
+6,Dell UltraSharp 27,Electronics,,91
+7,Moleskine Notebook,Stationery,,81
+8,Peloton Bike,Fitness,,47
+9,Moleskine Notebook,Stationery,,45
+10,Anker PowerPort,Electronics,,5
+11,Ergohuman Office Chair,Furniture,149.21,84
+12,Ninja Air Fryer,Kitchen,600.81,72
+13,Theragun Mini,Fitness,113.99,41
+14,Instant Pot Duo,Kitchen,382.85,31
+15,Keychron K2 Keyboard,Electronics,818.53,97
+16,Instant Pot Duo,Kitchen,574.35,-50
+17,Peloton Bike,Fitness,483.52,-50
+18,Theragun Mini,Fitness,521.3,-50
+19,Samsung T7 SSD,Electronics,1178.18,7
+20,Steelcase Leap V2,Furniture,1030.17,74
+21,Ergohuman Office Chair,Furniture,489.62,96
+22,Apple AirPods Pro,Electronics,223.01,31
+23,LED Desk Lamp,Furniture,546.74,34
+24,Anker PowerPort,Electronics,877.22,82
+25,Moleskine Notebook,Stationery,633.22,88
+26,Samsung T7 SSD,Electronics,132.9,60
+27,Keychron K2 Keyboard,Electronics,752.38,18
+28,Dell UltraSharp 27,Electronics,495.1,35
+29,Anker PowerPort,Electronics,631.32,41
+30,IKEA Billy Bookshelf,Furniture,441.05,63
+31,Moleskine Notebook,Stationery,792.21,40
+32,Steelcase Leap V2,Furniture,103.81,92
+33,Apple AirPods Pro,Electronics,165.11,65
+34,Peloton Bike,Fitness,271.02,48
+35,Ergohuman Office Chair,Furniture,1181.01,55
+36,LED Desk Lamp,Furniture,205.55,7
+37,Manduka Yoga Mat,Fitness,916.45,82
+38,Manduka Yoga Mat,Fitness,551.75,55
+39,Bowflex Dumbbells,Fitness,598.93,57
+40,IKEA Billy Bookshelf,Furniture,1021.87,70
+41,Instant Pot Duo,Kitchen,411.97,51
+42,Anker PowerPort,Electronics,177.44,41
+43,Post-it Super Sticky,Stationery,1061.73,31
+44,Ninja Air Fryer,Kitchen,138.39,32
+45,Logitech MX Master 3S,Electronics,711.04,58
+46,KitchenAid Mixer,Kitchen,1048.88,21
+47,Samsung T7 SSD,Electronics,20.5,99
+48,IKEA Billy Bookshelf,Furniture,284.63,96
+49,Steelcase Leap V2,Furniture,1110.87,98
+50,Standing Desk Pro,Furniture,997.58,97
+51,Steelcase Leap V2,Furniture,288.15,59
+52,Pyrex Glass Set,Kitchen,1072.12,6
+53,Standing Desk Pro,Furniture,319.68,13
+54,Post-it Super Sticky,Stationery,130.52,67
+55,Peloton Bike,Fitness,164.81,41
+56,Lamy Safari Fountain Pen,Stationery,23.22,81
+57,Dell UltraSharp 27,Electronics,194.84,10
+58,IKEA Billy Bookshelf,Furniture,163.37,74
+59,Parker Jotter Pen,Stationery,417.0,29
+60,Lamy Safari Fountain Pen,Stationery,968.55,96
+61,Anker PowerPort,Electronics,646.98,28
+62,Nespresso Vertuo,Kitchen,1058.96,94
+63,Ninja Air Fryer,Kitchen,690.55,55
+64,LED Desk Lamp,Furniture,847.18,77
+65,Manduka Yoga Mat,Fitness,902.18,33
+66,Nespresso Vertuo,Kitchen,845.85,64
+67,Nespresso Vertuo,Kitchen,256.97,31
+68,Anker PowerPort,Electronics,936.47,24
+69,Dell UltraSharp 27,Electronics,973.76,20
+70,IKEA Billy Bookshelf,Furniture,465.11,74
+71,Lamy Safari Fountain Pen,Stationery,1015.32,39
+72,Moleskine Notebook,Stationery,576.4,12
+73,Nespresso Vertuo,Kitchen,136.56,10
+74,Apple AirPods Pro,Electronics,1145.91,90
+75,Steelcase Leap V2,Furniture,344.36,83
+76,Pyrex Glass Set,Kitchen,172.98,30
+77,Manduka Yoga Mat,Fitness,954.38,29
+78,IKEA Billy Bookshelf,Furniture,914.91,7
+79,Parker Jotter Pen,Stationery,673.67,83
+80,Moleskine Notebook,Stationery,30.89,16
+81,Theragun Mini,Fitness,522.73,25
+82,Peloton Bike,Fitness,70.38,75
+83,Standing Desk Pro,Furniture,1145.13,56
+84,Keychron K2 Keyboard,Electronics,520.02,41
+85,Fitbit Charge 6,Fitness,189.33,62
+86,Bowflex Dumbbells,Fitness,266.93,76
+87,Ergohuman Office Chair,Furniture,744.83,17
+88,Nespresso Vertuo,Kitchen,1147.56,18
+89,Moleskine Notebook,Stationery,127.33,19
+90,Anker PowerPort,Electronics,761.14,96
+91,Post-it Super Sticky,Stationery,1154.11,43
+92,Peloton Bike,Fitness,520.83,100
+93,Pyrex Glass Set,Kitchen,1038.26,36
+94,Post-it Super Sticky,Stationery,58.02,58
+95,Apple AirPods Pro,Electronics,712.87,71
+96,Pyrex Glass Set,Kitchen,183.1,61
+97,Ergohuman Office Chair,Furniture,1164.77,82
+98,Theragun Mini,Fitness,584.94,54
+99,KitchenAid Mixer,Kitchen,176.85,65
+100,Logitech MX Master 3S,Electronics,1132.43,28

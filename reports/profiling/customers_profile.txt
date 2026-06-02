@@ -1,0 +1,38 @@
+PROFILE REPORT: customers
+
+Shape:
+(50, 4)
+
+Columns:
+['customer_id', 'customer_name', 'email', 'city']
+
+Data Types:
+customer_id      int64
+customer_name      str
+email              str
+city               str
+dtype: object
+
+Missing Values:
+customer_id      0
+customer_name    0
+email            0
+city             0
+dtype: int64
+
+Duplicate Rows:
+0
+
+Summary:
+        customer_id customer_name                  email  city
+count      50.00000            50                     50    50
+unique          NaN            38                     37     6
+top             NaN     Deepa Das  deepa.das@example.com  Pune
+freq            NaN             3                      4    10
+mean     1025.50000           NaN                    NaN   NaN
+std        14.57738           NaN                    NaN   NaN
+min      1001.00000           NaN                    NaN   NaN
+25%      1013.25000           NaN                    NaN   NaN
+50%      1025.50000           NaN                    NaN   NaN
+75%      1037.75000           NaN                    NaN   NaN
+max      1050.00000           NaN                    NaN   NaN

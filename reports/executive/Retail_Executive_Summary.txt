@@ -1,0 +1,44 @@
+RETAIL EXECUTIVE SUMMARY
+======================================================================
+
+1. EXECUTIVE KPIs
+----------------------------------------
+Total Revenue: $268,492.46
+Total Transactions: 199
+Total Customers: 50
+Total Products: 91
+
+2. MULTI-YEAR REVENUE PERFORMANCE
+----------------------------------------
+Year 2024.0: $124,186.83
+Year 2025.0: $116,413.63
+Year 2026.0: $27,892.00
+
+Best Performing Year: 2024.0
+
+3. CUSTOMER ACTIVITY TRENDS
+----------------------------------------
+Highest Customer Activity Month: January
+
+4. TOP 5 POWER USERS
+----------------------------------------
+Deepa Tanaka -> $13,742.57
+  sarah smith   -> $12,163.35
+Elena Khan -> $11,797.07
+Yuki Das -> $10,746.87
+Yuki Das -> $10,546.24
+
+5. TOP REGIONAL HUBS
+----------------------------------------
+Pune -> $63,567.17
+London -> $54,568.93
+Singapore -> $44,231.29
+
+6. SECTOR LEADER
+----------------------------------------
+Electronics -> $75,527.88
+
+7. CRITICAL INVENTORY ALERTS
+----------------------------------------
+LED Desk Lamp | Units Sold: 6 | Stock Left: 7
+Pyrex Glass Set | Units Sold: 10 | Stock Left: 6

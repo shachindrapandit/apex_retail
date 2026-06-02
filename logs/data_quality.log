@@ -1,0 +1,20 @@
+2026-05-26 10:50:56,699 - WARNING - Found 1 transactions with invalid customers
+2026-05-26 10:50:56,733 - WARNING - Found 3 negative stock records
+2026-05-26 10:50:57,557 - ERROR - Column 'stock' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -50, -50, -50
+2026-05-26 11:04:48,532 - WARNING - Found 1 transactions with invalid customers
+2026-05-26 11:04:48,603 - WARNING - Found 3 negative stock records
+2026-05-26 11:04:49,486 - ERROR - Column 'stock' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -50, -50, -50
+2026-05-28 12:24:15,696 - INFO - Removed 1 orphan transactions
+2026-05-28 12:24:15,851 - INFO - Master dataset created: /mnt/c/apex_retail/data/processed/master_sales_data.csv
+2026-05-28 12:39:24,158 - INFO - Sales trend analytics completed
+2026-05-28 12:55:17,864 - INFO - Inventory intelligence completed
+2026-05-28 13:23:11,984 - INFO - Executive Summary Report Generated
+2026-05-29 09:46:57,428 - WARNING - Found 1 transactions with invalid customers
+2026-05-29 09:46:57,484 - WARNING - Found 3 negative stock records
+2026-05-29 09:46:57,991 - ERROR - Column 'stock' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -50, -50, -50
+2026-05-29 09:48:12,087 - INFO - Removed 1 orphan transactions
+2026-05-29 09:48:12,183 - INFO - Master dataset created: /mnt/c/apex_retail/data/processed/master_sales_data.csv
+2026-05-29 09:48:48,149 - INFO - Sales trend analytics completed
+2026-05-29 10:07:39,200 - WARNING - Found 1 transactions with invalid customers
+2026-05-29 10:07:39,282 - WARNING - Found 3 negative stock records
+2026-05-29 10:07:40,364 - ERROR - Column 'stock' failed element-wise validator number 0: greater_than_or_equal_to(0) failure cases: -50, -50, -50

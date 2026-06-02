@@ -1,0 +1,51 @@
+Customer_ID,Customer_Name,Email,City
+1001,Rohan Smith,rohan.smith@example.com,Pune
+1002,Fatima Rodriguez,fatima.rodriguez@example.com,New York
+1003,ARJUN SHARMA,deepa.das@example.com,Dubai
+1004,Yuki Sharma,yuki.sharma@example.com,Dubai
+1005,Elena Sharma,elena.sharma@example.com,New York
+1006,  sarah smith  ,liam.tanaka@example.com,Mumbai
+1007,Meera Rodriguez,meera.rodriguez@example.com,Mumbai
+1008,Elena Tanaka,elena.tanaka@example.com,Pune
+1009,Carlos Verma,carlos.verma@example.com,London
+1010,Fatima Khan,fatima.khan@example.com,Dubai
+1011,Rohan Smith,fatima.khan@example.com,Singapore
+1012,Michael Khan,michael.khan@example.com,Singapore
+1013,Meera Das,meera.das@example.com,Singapore
+1014,Fatima Rodriguez,fatima.rodriguez@example.com,Dubai
+1015,Yuki Das,yuki.das@example.com,Pune
+1016,Elena Khan,elena.khan@example.com,London
+1017,Elena Smith,elena.smith@example.com,London
+1018,Rohan Rodriguez,rohan.rodriguez@example.com,London
+1019,Fatima Smith,fatima.smith@example.com,Pune
+1020,Arjun Smith,arjun.smith@example.com,Pune
+1021,Liam Rodriguez,liam.rodriguez@example.com,Mumbai
+1022,Deepa Tanaka,deepa.tanaka@example.com,Mumbai
+1023,Yuki Das,yuki.das@example.com,Pune
+1024,Sarah Tanaka,sarah.tanaka@example.com,Dubai
+1025,Carlos Gupta,carlos.gupta@example.com,Singapore
+1026,Aisha Khan,aisha.khan@example.com,Singapore
+1027,Deepa Tanaka,deepa.tanaka@example.com,Pune
+1028,Deepa Das,deepa.das@example.com,Singapore
+1029,Michael Khan,michael.khan@example.com,London
+1030,Meera Khan,meera.khan@example.com,Mumbai
+1031,Rohan Das,rohan.das@example.com,New York
+1032,Meera Das,meera.das@example.com,London
+1033,Sarah Patel,sarah.patel@example.com,New York
+1034,Deepa Das,deepa.das@example.com,Pune
+1035,Liam Verma,liam.verma@example.com,Pune
+1036,Liam Sharma,liam.sharma@example.com,Mumbai
+1037,Aisha Gupta,aisha.gupta@example.com,New York
+1038,Sarah Verma,sarah.verma@example.com,Pune
+1039,Yuki Gupta,yuki.gupta@example.com,Singapore
+1040,Fatima Smith,fatima.smith@example.com,Singapore
+1041,Sarah Khan,sarah.khan@example.com,Dubai
+1042,Aisha Gupta,aisha.gupta@example.com,London
+1043,Carlos Tanaka,carlos.tanaka@example.com,Mumbai
+1044,Fatima Gupta,fatima.gupta@example.com,Dubai
+1045,Fatima Khan,fatima.khan@example.com,Dubai
+1046,Deepa Khan,deepa.khan@example.com,Mumbai
+1047,Liam Rodriguez,liam.rodriguez@example.com,Mumbai
+1048,Arjun Sharma,arjun.sharma@example.com,London
+1049,Arjun Das,arjun.das@example.com,London
+1050,Deepa Das,deepa.das@example.com,New York
